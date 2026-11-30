@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>dr.gabyullaev – TikTok sign-in</title>
+<style>body{font:17px/1.6 system-ui,sans-serif;max-width:640px;margin:15vh auto;padding:0 20px;color:#14181d}</style></head>
+<body><h1>TikTok sign-in</h1><p id="m">Processing…</p>
+<script>{const p=new URLSearchParams(location.search),m=document.getElementById('m');
+if(p.get('error')){m.textContent='Sign-in was cancelled or failed: '+p.get('error');}
+else if(p.get('code')){m.textContent='Sign-in complete. Authorization code received. You can close this page.';}
+else{m.textContent='This page receives the TikTok sign-in result for the dr.gabyullaev app.';}}</script>
+<p><a href="/">Terms of Service and Privacy Policy</a></p></body></html>
